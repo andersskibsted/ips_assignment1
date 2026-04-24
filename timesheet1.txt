@@ -1,0 +1,18 @@
+# Template for collecting time-usage statistics for IPS 2026
+# Please use the format '15m', '2h', or '1 h 20 m' (spaces are ignored),
+#   or 'x' if you cannot, or prefer not to, give an estimate for some category.
+# Comments start with '#'. You may add your own explanatory remarks,
+#   but they might not get registered or processed systematically.
+#
+# For consistency, please count only the time _directly_ attributable to
+# completing each task, not the reading, etc., that you'd (presumably)
+# do in any case, at some point. See the assignment text for more details.
+#
+# YOUR ANSWERS WILL NOT AFFECT YOUR ASSIGNMENT SCORE.
+#
+Assignment: 1  # do not modify
+Task1:
+Task2code:
+Task2report:
+
+# Thanks!
